@@ -5,7 +5,7 @@
     "builds": [
         {
             "name": "zhengchen-1.54tft-wifi",
-            "sdkconfig_append": []
+            "sdkconfig_append": ["CONFIG_LANGUAGE_RU_RU=y"]
         }
     ]
 }
