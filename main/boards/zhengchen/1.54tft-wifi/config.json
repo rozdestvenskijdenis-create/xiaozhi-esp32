@@ -5,7 +5,10 @@
     "builds": [
         {
             "name": "zhengchen-1.54tft-wifi",
-            "sdkconfig_append": []
+            "partition_table": "partitions/v2/16m.csv",
+            "sdkconfig_append": [
+                "CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y"
+            ]
         }
     ]
 }
